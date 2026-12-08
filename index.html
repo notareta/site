@@ -9,18 +9,21 @@
 <meta name="theme-color" content="#1C1E1F">
 <link rel="icon" href="img/avatar.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="escuro.css">
 <script src="site.js" defer></script>
+<script src="historia.js" defer></script>
 </head>
-<body>
+<body class="escuro">
 <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
 <div class="noite">
 <header class="topo">
   <a class="logo" href="./" aria-label="Notareta, início">nota<span>reta</span></a>
   <nav aria-label="Principal">
-    <a href="#datas">Datas</a>
-    <a href="#como">Como trabalhamos</a>
+    <a href="#como">Como funciona</a>
+    <a href="#servicos">Serviços</a>
     <a href="#contador">Para contadores</a>
+    <a href="#quem">Quem somos</a>
     <a class="nav-teste" href="teste/">Teste grátis</a>
   </nav>
 </header>
@@ -29,9 +32,9 @@
 <section class="abertura">
   <div class="promessa">
     <h1>A sua nota fiscal está pronta para o IBS e a CBS?</h1>
-    <p class="lead">Conferimos as suas notas nas regras oficiais, mostramos linha por linha o que corrigir e quem corrige, e fazemos a correção no sistema junto com o seu contador.</p>
+    <p class="lead">Conferimos as suas notas nas regras oficiais e mostramos, linha por linha, o que corrigir e quem corrige.</p>
     <p class="acoes"><a class="botao amarelo" href="teste/">Testar minhas notas grátis</a> <a class="link" href="#como">Ver como funciona</a></p>
-    <p class="nota-rodape">Roda no seu computador. Os arquivos não são enviados para ninguém.</p>
+    <p class="nota-rodape">Roda no seu computador. Nenhum arquivo é enviado.</p>
   </div>
 
   <div class="palco" aria-hidden="true">
@@ -74,65 +77,151 @@
 </div>
 
 <section id="datas" class="datas" aria-labelledby="t-datas">
+  <p class="olho">Prazos oficiais</p>
   <h2 id="t-datas">O que já vale e o que vem aí</h2>
-  <p class="intro">Só datas com ato oficial. Quando algo ainda está em votação, dizemos.</p>
   <div class="trilho"><span class="hoje">Hoje</span><div class="risco"></div></div>
   <ol class="linha">
     <li class="vale">
       <h3>Já vale</h3>
-      <p>Se o seu sistema já preenche os campos do IBS e da CBS, um erro de combinação faz a SEFAZ recusar a nota. São cerca de 200 regras novas de validação.</p>
-      <p class="fonte">Nota Técnica 2025.002, versão 1.53 (outubro de 2026)</p>
+      <p>Erro de combinação nos campos do IBS e da CBS faz a SEFAZ recusar a nota.</p>
+      <p class="fonte">Nota Técnica 2025.002, v1.53</p>
     </li>
     <li>
       <h3>1º de janeiro de 2027</h3>
-      <p>A CBS começa a valer com alíquota definida pelo Senado. Em dezembro a votação ainda estava em andamento; o cálculo do TCU foi de 11,3%. O seu sistema precisa trocar a alíquota de teste pela nova.</p>
-      <p class="fonte">Agência Senado, 28/10/2026 · resultado da votação a confirmar</p>
+      <p>A CBS passa a valer com a alíquota do Senado. O sistema precisa trocar a alíquota de teste.</p>
+      <p class="fonte">Agência Senado, 28/10/2026 · votação a confirmar</p>
     </li>
     <li>
       <h3>1º de março de 2027</h3>
-      <p>Lojas do Simples Nacional passam a informar o IBS e a CBS nas notas de produto (NF-e e NFC-e). O cadastro precisa estar pronto antes.</p>
-      <p class="fonte">Ato Conjunto RFB/CGIBS nº 7, de 11/11/2026, art. 1º</p>
+      <p>Lojas do Simples passam a informar o IBS e a CBS na NF-e e na NFC-e.</p>
+      <p class="fonte">Ato Conjunto RFB/CGIBS nº 7, art. 1º</p>
     </li>
   </ol>
 </section>
 
-<section id="como" class="como" aria-labelledby="t-como">
-  <h2 id="t-como">Como trabalhamos</h2>
-  <ol class="passos">
-    <li class="revela">
-      <div class="tela t-solta" aria-hidden="true"><div class="zona-mini"><b>Arraste os XMLs aqui</b><span>até 10 notas</span></div><i class="xml">.xml</i><i class="xml x2">.xml</i></div>
-      <h3>Você testa</h3><p>Escolha até 10 XMLs no teste grátis. Em segundos você vê os erros, nota a nota, sem mandar arquivo para ninguém.</p>
-    </li>
-    <li class="revela">
-      <div class="tela t-achado" aria-hidden="true"><span class="selo revisar">Corrigir</span><b>Classificação não combina com o CST</b><p>NF-e 1.204, item 2: Arroz tipo 1, 5 kg</p><p class="quem">Quem resolve: cadastro + contador</p></div>
-      <h3>A gente explica</h3><p>Numa conversa de 15 minutos, mostramos o que cada achado significa e o que corrigir primeiro. Com o seu contador junto, se quiser.</p>
-    </li>
-    <li class="revela">
-      <div class="tela t-valida" aria-hidden="true"><p><span class="ok">Validada</span> Regra do arroz: CST 200, cClassTrib 200003</p><p><span class="ok">Validada</span> Regra do feijão: CST 200, cClassTrib 200003</p><p><span class="ok">Testada</span> Primeira nota de março autorizada</p></div>
-      <h3>A gente corrige</h3><p>Ajustamos o cadastro e as regras no seu sistema emissor. O seu contador valida cada regra antes de ela entrar em uso, e testamos as primeiras notas.</p>
-    </li>
-  </ol>
+<section id="como" class="historia" aria-labelledby="t-como" data-passo="0">
+  <div class="historia-fixo">
+    <div class="historia-texto">
+      <p class="olho">Como funciona</p>
+      <h2 id="t-como">Role e veja uma nota ser conferida.</h2>
+      <ol class="historia-passos">
+        <li data-n="0"><b>Você escolhe até 10 notas.</b> Os XMLs que o seu sistema já gera. Nada sai do seu computador.</li>
+        <li data-n="1"><b>A leitura confere cada campo.</b> CST, classificação, alíquota e totais, nas tabelas oficiais.</li>
+        <li data-n="2"><b>Os erros ficam grifados.</b> Nota por nota, item por item.</li>
+        <li data-n="3"><b>Cada erro diz quem corrige.</b> Cadastro, sistema ou contador.</li>
+        <li data-n="4"><b>O contador valida. A gente corrige.</b> No seu sistema, e testamos as primeiras notas.</li>
+      </ol>
+      <div class="historia-barra" aria-hidden="true"><i></i></div>
+    </div>
+    <div class="historia-palco" aria-hidden="true">
+      <div class="voa v1">nfe-1201.xml</div><div class="voa v2">nfe-1202.xml</div><div class="voa v3">nfe-1203.xml</div><div class="voa v4">nfe-1204.xml</div><div class="voa v5">nfe-1205.xml</div>
+      <div class="h-janela">
+        <div class="barra"><i></i><i></i><i></i><span>Teste da nota · exemplo fictício</span></div>
+        <div class="h-corpo">
+          <div class="h-scan"></div>
+          <table>
+            <thead><tr><th>Item</th><th>CST</th><th>cClassTrib</th><th>Situação</th></tr></thead>
+            <tbody>
+              <tr><td>Camiseta algodão</td><td>000</td><td>000001</td><td><span class="st ok-s">OK</span></td></tr>
+              <tr class="h-erro"><td>Arroz tipo 1, 5 kg</td><td><span class="antes">000</span><span class="depois">200</span></td><td>200003</td><td><span class="st er-s">Corrigir</span><span class="st va-s">Validada</span></td></tr>
+              <tr><td>Caneca cerâmica</td><td>000</td><td>000001</td><td><span class="st ok-s">OK</span></td></tr>
+              <tr class="h-erro"><td>Feijão carioca 1 kg</td><td><span class="antes">000</span><span class="depois">200</span></td><td>200003</td><td><span class="st er-s">Corrigir</span><span class="st va-s">Validada</span></td></tr>
+              <tr><td>Sabonete 90 g</td><td>000</td><td>000001</td><td><span class="st ok-s">OK</span></td></tr>
+            </tbody>
+          </table>
+          <div class="h-quem"><p class="q1"><b>Quem corrige:</b> o cadastro, com o contador. <span>CST e classificação não combinam.</span></p><p class="q2"><b>Corrigido:</b> CST 200, regra validada pelo contador. <span>Primeira nota de teste autorizada.</span></p></div>
+        </div>
+      </div>
+      <div class="h-carimbo">Pronta para março</div>
+    </div>
+  </div>
 </section>
 
-<section class="ofertas" aria-labelledby="t-ofertas">
-  <h2 id="t-ofertas">O que fazemos</h2>
-  <dl class="cardapio">
-    <div><dt>Pronto para março</dt><dd>Para lojas do Simples: ensaio do cadastro, regras no sistema validadas pelo contador e teste das primeiras notas de março.</dd></div>
-    <div><dt>Nota que volta</dt><dd>Para quem já preenche o IBS e a CBS: conferência de até 300 notas, cada erro com o código oficial de recusa e quem corrige.</dd></div>
-    <div><dt>Virada de 2027</dt><dd>Conferir se o seu sistema troca a alíquota de teste pela de 2027 no dia certo.</dd></div>
-    <div><dt>Nota em dia</dt><dd>Todo mês, o teste roda com as notas do mês e avisamos quando uma regra ou tabela oficial muda.</dd></div>
-  </dl>
+<section class="cta-meio"><div class="faixa-cta"><p><b>Leva menos de um minuto.</b> Sem cadastro, sem enviar arquivo.</p><a class="botao amarelo" href="teste/">Testar minhas notas grátis</a></div></section>
+
+<section class="mesa" aria-labelledby="t-mesa">
+  <div class="colunas">
+    <div>
+      <p class="olho">O que você recebe</p>
+      <h2 id="t-mesa">Um relatório que o seu contador entende em 2 minutos.</h2>
+      <ul class="lista-check">
+        <li>Cada erro com a nota, o item e a regra oficial</li>
+        <li>Quem corrige: cadastro, sistema ou contador</li>
+        <li>Planilha pronta para o contador validar</li>
+      </ul>
+    </div>
+    <div class="folha revela" aria-hidden="true">
+      <p class="folha-topo">Notareta · Teste da nota</p>
+      <p class="folha-titulo">Loja Exemplo Ltda</p>
+      <p class="folha-veredito">2 de 5 notas têm erro no preenchimento do IBS/CBS.</p>
+      <div class="folha-item"><span class="selo revisar">Corrigir</span><div><b>Classificação não combina com o CST</b><span>NF-e 1.204 · item 2 · Arroz tipo 1, 5 kg</span><span class="quem-f">Quem resolve: cadastro + contador</span></div></div>
+      <div class="folha-item"><span class="selo conferir">Conferir</span><div><b>Produto com NCM de redução na lei</b><span>NF-e 1.205 · item 1 · Feijão carioca 1 kg</span><span class="quem-f">Quem decide: contador</span></div></div>
+      <p class="folha-pe">Exemplo fictício · conferência técnica, decisão do contador</p>
+    </div>
+  </div>
+</section>
+
+<section id="servicos" class="ofertas" aria-labelledby="t-ofertas">
+  <p class="olho">Serviços</p>
+  <h2 id="t-ofertas">Tudo o que fazemos, do teste à nota em dia.</h2>
+  <p class="intro-s">Comece pelo teste grátis. Se ele achar algo, escolha o que resolve o seu caso.</p>
+  <div class="cartoes">
+    <article class="cartao">
+      <p class="tag">Grátis</p>
+      <h3>Teste da nota</h3>
+      <p class="para">Para qualquer empresa que emite NF-e ou NFC-e.</p>
+      <ul><li>Até 10 notas, em segundos</li><li>Relatório e planilha para o contador</li><li>Nenhum arquivo sai do seu computador</li></ul>
+      <a class="quero" href="teste/">Fazer o teste agora</a>
+    </article>
+    <article class="cartao">
+      <p class="tag">Simples Nacional</p>
+      <h3>Pronto para março</h3>
+      <p class="para">Para lojas do Simples antes de 01/03/2027.</p>
+      <ul><li>Ensaio do cadastro de produtos</li><li>Regras no sistema, validadas pelo contador</li><li>Primeiras notas de março testadas</li></ul>
+      <a class="quero" href="mailto:notareta.fiscal@gmail.com?subject=Quero%20saber%20sobre%3A%20Pronto%20para%20mar%C3%A7o">Quero este serviço</a>
+    </article>
+    <article class="cartao">
+      <p class="tag">Regime normal</p>
+      <h3>Nota que volta</h3>
+      <p class="para">Para quem já tem nota recusada pela SEFAZ.</p>
+      <ul><li>Até 300 notas conferidas</li><li>Cada recusa com o código oficial</li><li>Quem corrige cada erro</li></ul>
+      <a class="quero" href="mailto:notareta.fiscal@gmail.com?subject=Quero%20saber%20sobre%3A%20Nota%20que%20volta">Quero este serviço</a>
+    </article>
+    <article class="cartao">
+      <p class="tag">Regime normal</p>
+      <h3>Virada de 2027</h3>
+      <p class="para">Para quem emite no Lucro Presumido ou Real.</p>
+      <ul><li>O sistema troca a alíquota de teste</li><li>Conferência no dia da virada</li><li>Primeiras notas de janeiro conferidas</li></ul>
+      <a class="quero" href="mailto:notareta.fiscal@gmail.com?subject=Quero%20saber%20sobre%3A%20Virada%20de%202027">Quero este serviço</a>
+    </article>
+    <article class="cartao">
+      <p class="tag">Preço e margem <span class="novo">novo</span></p>
+      <h3>Preço 2027</h3>
+      <p class="para">Para quem quer saber se o preço ainda dá lucro.</p>
+      <ul><li>Seus produtos mais vendidos, com o imposto de 2027</li><li>Conta feita com a calculadora oficial</li><li>Regras validadas pelo contador; o preço final é decisão sua</li></ul>
+      <a class="quero" href="mailto:notareta.fiscal@gmail.com?subject=Quero%20saber%20sobre%3A%20Pre%C3%A7o%202027">Quero este serviço</a>
+    </article>
+    <article class="cartao">
+      <p class="tag">Mensal</p>
+      <h3>Nota em dia</h3>
+      <p class="para">Para quem já corrigiu e quer continuar certo.</p>
+      <ul><li>Teste todo mês com as notas do mês</li><li>Aviso quando uma regra oficial muda</li><li>Correção rápida quando algo sai do lugar</li></ul>
+      <a class="quero" href="mailto:notareta.fiscal@gmail.com?subject=Quero%20saber%20sobre%3A%20Nota%20em%20dia">Quero este serviço</a>
+    </article>
+  </div>
+  <div class="faixa-contador"><p><b>É contador?</b> Os mesmos serviços, com a marca do seu escritório. A parte técnica é nossa.</p><a class="botao" href="#contador">Ver a parceria</a></div>
   <p class="preco">Preço fechado e escrito antes de começar. Sem surpresa no meio.</p>
 </section>
 
 <section id="contador" class="contador" aria-labelledby="t-contador">
   <div class="colunas">
     <div>
+      <p class="olho">Para contadores</p>
       <h2 id="t-contador">O seu contador decide. A gente executa.</h2>
-      <p class="texto">A classificação de cada produto e o enquadramento são decisão do contador, e continuam sendo. A Notareta cuida da parte técnica: o sistema, o cadastro e a conferência nota a nota nas tabelas oficiais da Receita.</p>
+      <p class="texto">A classificação e o enquadramento são do contador. A Notareta cuida do sistema, do cadastro e da conferência nota a nota.</p>
       <div class="para-contador">
         <h3>É contador?</h3>
-        <p>Entregue aos seus clientes um diagnóstico das notas com o nome do seu escritório. A gente faz a conferência e a correção técnica por trás; você fica com a decisão e com o cliente.</p>
+        <p>Entregue aos seus clientes o diagnóstico com a marca do seu escritório. A parte técnica é nossa.</p>
         <p><a class="botao amarelo" href="mailto:notareta.fiscal@gmail.com?subject=Sou%20contador%20e%20quero%20conversar">Falar sobre parceria</a></p>
       </div>
     </div>
@@ -147,13 +236,25 @@
   </div>
 </section>
 
+<section id="quem" class="quem" aria-labelledby="t-quem">
+  <div class="cartao-quem">
+    <span class="monograma" aria-hidden="true">GO</span>
+    <div>
+      <p class="olho">Quem está por trás</p>
+      <h2 id="t-quem">Gabryel N. Oliveira, fundador</h2>
+      <p>Você fala direto com quem confere as suas notas. Engenharia acelerada por IA, com revisão humana em cada entrega.</p>
+      <p><a class="link-claro" href="mailto:notareta.fiscal@gmail.com">notareta.fiscal@gmail.com</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="perguntas" aria-labelledby="t-perguntas">
-  <h2 id="t-perguntas">Perguntas</h2>
-  <details><summary>Sou do Simples Nacional. Isso me afeta?</summary><p>Sim, a partir de 1º de março de 2027 nas notas de produto. Até lá, o teste grátis mostra o que o seu cadastro precisa ter pronto: NCM válido, produtos que podem ter tratamento especial na lei e itens cadastrados de formas diferentes.</p></details>
+  <p class="olho">Perguntas</p>
+  <h2 id="t-perguntas">O que mais perguntam</h2>
+  <details><summary>Sou do Simples Nacional. Isso me afeta?</summary><p>Sim, a partir de 1º de março de 2027 nas notas de produto. O teste grátis mostra o que o seu cadastro precisa ter pronto.</p></details>
   <details><summary>Vou ter que trocar de sistema?</summary><p>Na maioria dos casos, não. O trabalho é ajustar o cadastro e as regras do sistema que você já usa.</p></details>
-  <details><summary>Vocês dão parecer tributário?</summary><p>Não. A conferência é técnica, feita com as tabelas oficiais da Receita Federal. A decisão sobre o imposto de cada produto é do seu contador.</p></details>
-  <details><summary>O que acontece com os meus arquivos?</summary><p>No teste grátis, nada: ele roda inteiro no seu navegador e a página não tem permissão para enviar dados. No serviço, os arquivos ficam guardados só pelo tempo do trabalho, com prazo de apagar escrito no contrato.</p></details>
-  <details><summary>Como vocês usam IA?</summary><p>Engenharia sênior acelerada por IA, com revisão humana em cada entrega. Nada vai para o cliente sem uma pessoa conferir.</p></details>
+  <details><summary>Vocês dão parecer tributário?</summary><p>Não. A conferência é técnica, com as tabelas oficiais da Receita. A decisão sobre o imposto é do seu contador.</p></details>
+  <details><summary>O que acontece com os meus arquivos?</summary><p>No teste grátis, nada: ele roda no seu navegador e a página não pode enviar dados. No serviço, os arquivos ficam só pelo tempo do trabalho, com prazo de apagar no contrato.</p></details>
 </section>
 
 <section class="final" aria-labelledby="t-final">
