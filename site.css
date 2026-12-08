@@ -1,0 +1,128 @@
+/* Notareta · site. Paleta A "Marca-texto" (marca/notareta/cores.css). O amarelo nunca é cor de texto sobre papel. */
+@font-face{font-family:Archivo;font-weight:700;font-display:swap;src:url(fonts/archivo-700.woff2) format('woff2')}
+@font-face{font-family:Archivo;font-weight:800;font-display:swap;src:url(fonts/archivo-800.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:400;font-display:swap;src:url(fonts/inter-400.woff2) format('woff2')}
+@font-face{font-family:Inter;font-weight:600;font-display:swap;src:url(fonts/inter-600.woff2) format('woff2')}
+
+:root{
+  --grafite:#1C1E1F;--grafite-2:#272A2B;--papel:#F5F3EE;--branco:#FFFFFF;
+  --marca:#F2D43D;--realce:#F8E58A;--conferido:#1F7A4D;--revisar:#C2410C;
+  --suave-claro:#4A4D4A;--suave-escuro:#B9BDB8;--linha:#D9D5CB;
+  --titulo:Archivo,'Arial Narrow',Arial,sans-serif;--texto:Inter,'Segoe UI',Arial,sans-serif;
+  --largura:1120px;--medida:62ch;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--papel);color:var(--grafite);font:400 17px/1.6 var(--texto);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--titulo);font-weight:800;line-height:1.08;margin:0;letter-spacing:-.01em}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:14px}
+h3{font-size:20px;font-weight:700;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--grafite);outline-offset:3px;box-shadow:0 0 0 6px var(--marca)}
+.pular{position:absolute;left:-999px;top:8px;background:var(--grafite);color:var(--papel);padding:8px 12px;z-index:9}
+.pular:focus{left:8px}
+
+/* logo: "nota" + "reta" sobre o realce */
+.logo{font-family:var(--titulo);font-weight:800;font-size:26px;text-decoration:none;letter-spacing:-.02em}
+.logo span{background:var(--marca);padding:0 3px;margin-left:1px}
+.logo.pequeno{font-size:18px;margin-right:8px}
+
+.topo{max-width:var(--largura);margin:0 auto;padding:22px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.topo nav{display:flex;gap:22px;flex-wrap:wrap;align-items:center;font-size:15px}
+.topo nav a{text-decoration:none;color:var(--suave-claro)}
+.topo nav a:hover{color:var(--grafite);text-decoration:underline}
+.topo .nav-teste{color:var(--grafite);font-weight:600;border-bottom:3px solid var(--marca)}
+
+section{max-width:var(--largura);margin:0 auto;padding:72px 24px}
+.intro{color:var(--suave-claro);max-width:var(--medida);margin-bottom:32px}
+
+.botao{display:inline-block;font:600 16px/1 var(--texto);text-decoration:none;background:var(--grafite);color:var(--papel);padding:16px 22px;border-radius:6px;border:2px solid var(--grafite)}
+.botao:hover{background:var(--grafite-2)}
+.botao.amarelo{background:var(--marca);color:var(--grafite);border-color:var(--marca)}
+.botao.amarelo:hover{background:var(--realce)}
+.botao.claro{background:var(--papel);color:var(--grafite);border-color:var(--papel)}
+.link{font-weight:600;margin-left:18px;text-underline-offset:4px}
+
+/* abertura: a promessa e a nota marcada */
+.abertura{display:grid;grid-template-columns:1.05fr 1fr;gap:56px;align-items:center;padding-top:40px}
+.abertura h1{font-size:clamp(38px,6vw,68px);max-width:12ch;margin-bottom:22px}
+.lead{font-size:19px;max-width:46ch;color:var(--suave-claro)}
+.acoes{margin:28px 0 14px}
+.nota-rodape{font-size:14px;color:var(--suave-claro)}
+
+.cupom{margin:0;position:relative}
+.papel{background:var(--branco);padding:26px 24px 40px;transform:rotate(-1.2deg);box-shadow:0 18px 40px -24px rgba(28,30,31,.45);
+  -webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,radial-gradient(circle at 10px 0,transparent 9px,#000 9.5px) bottom/20px 12px repeat-x;
+          mask:linear-gradient(#000 0 0) top/100% calc(100% - 12px) no-repeat,radial-gradient(circle at 10px 0,transparent 9px,#000 9.5px) bottom/20px 12px repeat-x}
+.papel .cab{font-size:13px;color:var(--suave-claro);border-bottom:1px dashed var(--linha);padding-bottom:12px}
+.papel .cab b{color:var(--grafite);font-size:15px}
+.papel table{width:100%;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.papel th{text-align:left;font-size:12px;font-weight:600;color:var(--suave-claro);padding:10px 6px 6px}
+.papel td{padding:10px 6px;border-bottom:1px dashed var(--linha)}
+.papel td:nth-child(n+2){white-space:nowrap}
+.papel tr.grifada td{position:relative;font-weight:600}
+.papel tr.grifada{background:linear-gradient(100deg,transparent 0 1%,var(--marca) 2% 97%,transparent 99%) no-repeat left/0% 100%;animation:grifar .9s .5s cubic-bezier(.6,0,.2,1) forwards}
+@keyframes grifar{to{background-size:100% 100%}}
+@media (prefers-reduced-motion:reduce){.papel tr.grifada{animation:none;background-size:100% 100%}}
+.papel .total{margin:16px 0 0;font-size:13px;color:var(--conferido);font-weight:600}
+.margem{margin:18px 0 0 34px;padding-left:16px;border-left:3px solid var(--revisar);font-size:15px;max-width:40ch}
+.selo{display:inline-block;font:700 13px/1 var(--texto);padding:5px 9px;border-radius:3px;margin-bottom:8px;color:var(--branco)}
+.selo.revisar{background:var(--revisar)}
+
+/* datas: uma sequência real, então numerada pela própria linha */
+.datas{border-top:1px solid var(--linha)}
+.linha{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:0;counter-reset:d}
+.linha li{padding:22px 26px 6px 0;border-top:6px solid var(--grafite);margin-right:22px}
+.linha li.vale{border-top-color:var(--revisar)}
+.linha li p{max-width:34ch}
+.fonte{font-size:13px;color:var(--suave-claro)}
+
+.como{border-top:1px solid var(--linha)}
+.passos{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:32px;counter-reset:p}
+.passos li{counter-increment:p}
+.passos li::before{content:counter(p);display:block;font:800 56px/1 var(--titulo);color:var(--grafite);margin-bottom:10px;
+  background:linear-gradient(transparent 58%,var(--marca) 58% 88%,transparent 88%);width:max-content;padding:0 4px}
+
+/* ofertas como itens de um cupom, com pontilhado até a descrição */
+.ofertas{border-top:1px solid var(--linha)}
+.cardapio{margin:28px 0 0;max-width:860px}
+.cardapio div{display:grid;grid-template-columns:220px 1fr;gap:24px;padding:18px 0;border-bottom:1px dashed var(--suave-claro)}
+.cardapio dt{font:700 20px/1.2 var(--titulo)}
+.cardapio dd{margin:0;color:var(--suave-claro)}
+.preco{margin-top:22px;font-weight:600}
+
+.contador{max-width:none;background:var(--grafite);color:var(--papel);padding-left:max(24px,calc((100% - var(--largura))/2 + 24px));padding-right:max(24px,calc((100% - var(--largura))/2 + 24px))}
+.contador h2{max-width:18ch}
+.colunas{display:grid;grid-template-columns:1fr 1fr;gap:56px;margin-top:22px;max-width:var(--largura)}
+.colunas>p{font-size:19px;color:var(--suave-escuro);max-width:var(--medida)}
+.para-contador{border-left:6px solid var(--marca);padding-left:24px}
+.para-contador p{color:var(--suave-escuro)}
+.contador :focus-visible{outline-color:var(--papel)}
+
+.perguntas details{max-width:820px}
+details{border-bottom:1px solid var(--linha);padding:16px 0}
+summary{cursor:pointer;font:700 19px/1.3 var(--titulo);list-style:none;padding-right:30px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary::after{content:'+';position:absolute;right:0;top:-2px;font-size:26px;font-weight:400}
+details[open] summary::after{content:'−'}
+details p{margin:10px 0 0;color:var(--suave-claro);max-width:var(--medida)}
+
+.final{text-align:left;border-top:6px solid var(--grafite);margin-bottom:24px}
+.final h2{font-size:clamp(34px,5vw,54px)}
+
+.rodape{max-width:var(--largura);margin:0 auto;padding:28px 24px 48px;border-top:1px solid var(--linha);font-size:14px;color:var(--suave-claro)}
+.rodape p{max-width:90ch}
+.rodape .logo{color:var(--grafite)}
+
+@media (max-width:860px){
+  .abertura,.colunas{grid-template-columns:1fr;gap:40px}
+  .linha,.passos{grid-template-columns:1fr;gap:28px}
+  .linha li{margin-right:0}
+  .cardapio div{grid-template-columns:1fr;gap:6px}
+  .margem{margin-left:10px}
+  section{padding:56px 20px}
+  .link{display:inline-block;margin:14px 0 0}
+}
+@media (max-width:420px){.papel{padding:20px 12px 36px}.papel table{font-size:12.5px}.papel td,.papel th{padding:8px 3px}}
