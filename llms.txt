@@ -1,0 +1,25 @@
+# Notareta
+
+> A Notareta faz a adequação técnica das notas fiscais (NF-e e NFC-e) à reforma tributária do consumo no Brasil (IBS e CBS). Confere as notas nas regras oficiais, mostra nota a nota o que corrigir e quem corrige (cadastro, sistema ou contador) e faz a correção no sistema que a empresa já usa. Não dá parecer tributário nem jurídico: o enquadramento e a classificação final são do contador da empresa.
+
+## Teste grátis
+- [Teste da nota](https://notareta.com/teste/): confere até 10 XMLs de notas de saída no próprio navegador. Nenhum arquivo é enviado: a página bloqueia qualquer envio de dados (Content-Security-Policy com connect-src 'none'). O resultado é um relatório e uma planilha para o contador.
+- [Relatório de exemplo (PDF, dados fictícios)](https://notareta.com/exemplo-relatorio.pdf)
+
+## Serviços
+- Pronto para março: ensaio do cadastro de produtos e das regras no sistema para empresas do Simples Nacional, que passam a informar o IBS e a CBS na NF-e e na NFC-e em 01/03/2027 (Ato Conjunto RFB/CGIBS nº 7, art. 1º, § 1º).
+- Nota que volta: conferência de até 300 notas recusadas pela SEFAZ, com o código oficial de cada recusa e quem corrige.
+- Virada de 2027: troca da alíquota de teste da CBS e conferência das primeiras notas de janeiro para Lucro Presumido e Real.
+- Preço 2027: os produtos mais vendidos com o imposto de 2027, calculado com a calculadora oficial. O preço final é decisão da empresa.
+- Nota em dia: teste mensal das notas e aviso quando uma regra oficial muda.
+
+## Para quem
+- Empresas que emitem NF-e ou NFC-e (lojas, e-commerce, indústria, distribuição).
+- Agências de e-commerce e implantadores de ERP (Bling, Tiny, Omie e outros) que querem oferecer a adequação aos clientes com a própria marca.
+- Escritórios de contabilidade: a decisão é do contador, e a parte técnica é da Notareta.
+
+## Contato
+- Site: https://notareta.com
+- WhatsApp: +55 11 92122-7482 (segunda a sexta, das 9h às 18h)
+- E-mail: notareta.fiscal@gmail.com
+- Fundador: Gabryel N. Oliveira
